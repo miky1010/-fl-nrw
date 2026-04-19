@@ -1,0 +1,19 @@
+[
+  { "id": "bielefeld-a", "name": "FC Bielefeld Ost", "short": "BIO", "city": "Bielefeld", "status": "active", "color": "#0fae4e", "x": 56, "y": 12, "lpos": "r", "founded": 2023, "coach": "M. Keller", "players": 22 },
+  { "id": "bielefeld-b", "name": "SC Bielefeld West", "short": "BIW", "city": "Bielefeld", "status": "active", "color": "#1d4ed8", "x": 56, "y": 12, "lpos": "r", "founded": 2023, "coach": "A. Brand", "players": 19, "hideLabel": true },
+  { "id": "hamm", "name": "SG Hamm United", "short": "HAM", "city": "Hamm", "status": "active", "color": "#e11d48", "x": 43, "y": 21, "lpos": "t", "founded": 2023, "coach": "T. Vogel", "players": 21 },
+  { "id": "selm", "name": "Selmer SC", "short": "SEL", "city": "Selm", "status": "active", "color": "#f59e0b", "x": 36, "y": 22, "lpos": "t", "founded": 2024, "coach": "R. Huber", "players": 18 },
+  { "id": "waltrop", "name": "SV Waltrop", "short": "WAL", "city": "Waltrop", "status": "active", "color": "#8b5cf6", "x": 34, "y": 24, "lpos": "l", "founded": 2023, "coach": "S. Arnold", "players": 20 },
+  { "id": "borken", "name": "FC Borken Heavy", "short": "BOR", "city": "Borken", "status": "active", "color": "#14b8a6", "x": 26, "y": 16, "lpos": "l", "founded": 2024, "coach": "K. Mertens", "players": 17 },
+  { "id": "schwerte", "name": "Sportfreunde Schwerte", "short": "SCH", "city": "Schwerte", "status": "active", "color": "#0fae4e", "x": 38, "y": 30, "lpos": "t", "founded": 2023, "coach": "B. Koch", "players": 23 },
+  { "id": "westhofen", "name": "TuS Westhofen", "short": "WES", "city": "Westhofen", "status": "active", "color": "#fbbf24", "x": 41, "y": 33, "lpos": "r", "founded": 2024, "coach": "D. Lang", "players": 16 },
+  { "id": "hagen", "name": "VfL Hagen Heroes", "short": "HAG", "city": "Hagen", "status": "active", "color": "#0ea5e9", "x": 35, "y": 36, "lpos": "l", "founded": 2023, "coach": "P. Wolff", "players": 20 },
+  { "id": "hemer", "name": "Hemer FC", "short": "HEM", "city": "Hemer", "status": "active", "color": "#0fae4e", "x": 47, "y": 36, "lpos": "r", "founded": 2024, "coach": "J. Neuer", "players": 18 },
+  { "id": "duisburg", "name": "MSV Duisburg U", "short": "DUI", "city": "Duisburg", "status": "new", "color": "#e63946", "x": 22, "y": 26, "lpos": "l", "founded": 2025, "coach": "-", "players": 15 },
+  { "id": "essen", "name": "Essen XL", "short": "ESS", "city": "Essen", "status": "new", "color": "#e63946", "x": 25, "y": 28, "lpos": "b", "founded": 2025, "coach": "-", "players": 14 },
+  { "id": "velbert", "name": "Velbert Rhinos", "short": "VEL", "city": "Velbert", "status": "new", "color": "#e63946", "x": 28, "y": 32, "lpos": "b", "founded": 2025, "coach": "-", "players": 16 },
+  { "id": "geldern", "name": "Geldern Gladiators", "short": "GEL", "city": "Geldern", "status": "new", "color": "#e63946", "x": 10, "y": 13, "lpos": "t", "founded": 2025, "coach": "-", "players": 13 },
+  { "id": "herongen", "name": "SV Herongen", "short": "HRG", "city": "Herongen", "status": "new", "color": "#e63946", "x": 9, "y": 18, "lpos": "b", "founded": 2025, "coach": "-", "players": 15 },
+  { "id": "menden", "name": "SG Menden Bears", "short": "MEN", "city": "Menden", "status": "new", "color": "#e63946", "x": 42, "y": 37, "lpos": "b", "founded": 2025, "coach": "-", "players": 17 },
+  { "id": "hagen-b", "name": "FC Hagen United", "short": "HGU", "city": "Hagen", "status": "building", "color": "#d6ff3a", "x": 36, "y": 35, "lpos": "l", "founded": 2025, "coach": "-", "players": 9, "hideLabel": true }
+]

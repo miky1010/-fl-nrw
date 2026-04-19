@@ -1,0 +1,8 @@
+[
+  { "id": "1", "tag": "Spielbericht", "tagColor": "#0fae4e", "date": "12. APR 2026", "readTime": "3", "title": "Bielefeld Ost krönt sich zum Herbstmeister", "excerpt": "Mit einem 4:1-Sieg gegen Hamm sichert sich der FC Bielefeld Ost vorzeitig die Herbstmeisterschaft.", "image": "" },
+  { "id": "2", "tag": "Neuzugang", "tagColor": "#e63946", "date": "08. APR 2026", "readTime": "2", "title": "Sechs neue Teams starten 2025 in die Saison", "excerpt": "Von Duisburg bis Menden — die Liga wächst. Sechs neue Mannschaften bereichern die kommende Spielzeit.", "image": "" },
+  { "id": "3", "tag": "Community", "tagColor": "#d6ff3a", "date": "02. APR 2026", "readTime": "4", "title": "ÜFL-Fanfest 2026: Jetzt Tickets sichern", "excerpt": "Am 20. Juni trifft sich die gesamte Liga in Hamm zum großen Sommerfest mit Showspiel.", "image": "" },
+  { "id": "4", "tag": "Portrait", "tagColor": "#0fae4e", "date": "28. MÄR 2026", "readTime": "6", "title": "Der Ball ist rund, wir auch.", "excerpt": "Torjäger Marco Brandt im Gespräch über Fußball, Gewicht und Teamgeist.", "image": "" },
+  { "id": "5", "tag": "Spielbericht", "tagColor": "#0fae4e", "date": "22. MÄR 2026", "readTime": "3", "title": "Derby-Nacht in Bielefeld: 3:3 im Stadtduell", "excerpt": "Bielefeld Ost und West trennen sich in einem packenden Derby unentschieden. 400 Zuschauer feiern mit.", "image": "" },
+  { "id": "6", "tag": "Ankündigung", "tagColor": "#e63946", "date": "15. MÄR 2026", "readTime": "2", "title": "Trainingslager in Winterberg - Anmeldung offen", "excerpt": "Vom 15.-17. Mai bietet die Liga ein gemeinsames Trainingslager mit Coaches und Ernaehrungsberatung.", "image": "" }
+]

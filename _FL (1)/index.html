@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>ÜFL — Übergewichtigen Fussball Liga</title>
+<script src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="root"></div>
+
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+
+<script>
+// Load JSON data files, then signal ready
+window.__dataReady = false;
+window.__dataCallbacks = [];
+window.onDataReady = function(cb) {
+  if (window.__dataReady) cb();
+  else window.__dataCallbacks.push(cb);
+};
+
+Promise.all([
+  fetch('data/news.json').then(r => r.json()),
+  fetch('data/teams.json').then(r => r.json()),
+  fetch('data/settings.json').then(r => r.json())
+]).then(function([news, teams, settings]) {
+  window.__NEWS = news;
+  window.__TEAMS = teams;
+  window.__SETTINGS = settings;
+  window.__dataReady = true;
+  window.__dataCallbacks.forEach(function(cb) { cb(); });
+}).catch(function() {
+  // Fallback: data.jsx will provide defaults
+  window.__dataReady = true;
+  window.__dataCallbacks.forEach(function(cb) { cb(); });
+});
+
+// Netlify Identity redirect
+if (window.netlifyIdentity) {
+  window.netlifyIdentity.on('init', function(user) {
+    if (!user) {
+      window.netlifyIdentity.on('login', function() {
+        document.location.href = '/admin/';
+      });
+    }
+  });
+}
+</script>
+<script type="text/babel" src="src/data.jsx"></script>
+<script type="text/babel" src="src/components.jsx"></script>
+<script type="text/babel" src="src/hero.jsx"></script>
+<script type="text/babel" src="src/sections.jsx"></script>
+<script type="text/babel" src="src/map.jsx"></script>
+<script type="text/babel" src="src/table.jsx"></script>
+<script type="text/babel" src="src/news.jsx"></script>
+<script type="text/babel" src="src/gallery.jsx"></script>
+<script type="text/babel" src="src/bmi.jsx"></script>
+<script type="text/babel" src="src/app.jsx"></script>
+</body>
+</html>

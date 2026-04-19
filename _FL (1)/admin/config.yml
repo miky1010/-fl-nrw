@@ -1,0 +1,77 @@
+backend:
+  name: git-gateway
+  branch: main
+
+media_folder: "assets/uploads"
+public_folder: "/assets/uploads"
+
+locale: de
+
+collections:
+  - name: "news"
+    label: "News-Artikel"
+    label_singular: "News-Artikel"
+    folder: "data/news"
+    create: true
+    slug: "{{slug}}"
+    extension: "json"
+    format: "json"
+    fields:
+      - { label: "ID", name: "id", widget: "string" }
+      - label: "Kategorie"
+        name: "tag"
+        widget: "select"
+        options: ["Spielbericht", "Neuzugang", "Community", "Portrait", "Ankündigung", "Turnier"]
+      - label: "Tag-Farbe"
+        name: "tagColor"
+        widget: "select"
+        options:
+          - { label: "Grün", value: "#0fae4e" }
+          - { label: "Rot", value: "#e63946" }
+          - { label: "Lime", value: "#d6ff3a" }
+      - { label: "Datum", name: "date", widget: "string", hint: "z.B. 19. APR 2026" }
+      - { label: "Lesezeit (Minuten)", name: "readTime", widget: "string", default: "3" }
+      - { label: "Titel", name: "title", widget: "string" }
+      - { label: "Vorschautext", name: "excerpt", widget: "text" }
+      - { label: "Vorschaubild", name: "image", widget: "image", required: false, allow_multiple: false }
+
+  - name: "teams"
+    label: "Mannschaften"
+    label_singular: "Mannschaft"
+    folder: "data/teams"
+    create: true
+    slug: "{{fields.id}}"
+    extension: "json"
+    format: "json"
+    fields:
+      - { label: "ID (Kurzname, kein Leerzeichen)", name: "id", widget: "string" }
+      - { label: "Vollständiger Name", name: "name", widget: "string" }
+      - { label: "Kürzel (3 Buchstaben)", name: "short", widget: "string" }
+      - { label: "Stadt", name: "city", widget: "string" }
+      - label: "Status"
+        name: "status"
+        widget: "select"
+        options:
+          - { label: "Aktiv (Saison 2024)", value: "active" }
+          - { label: "Neu (Saison 2025)", value: "new" }
+          - { label: "Im Aufbau", value: "building" }
+      - { label: "Team-Farbe", name: "color", widget: "color", default: "#0fae4e" }
+      - { label: "Gegründet", name: "founded", widget: "number", default: 2025 }
+      - { label: "Trainer", name: "coach", widget: "string", default: "—" }
+      - { label: "Anzahl Spieler", name: "players", widget: "number", default: 15 }
+
+  - name: "settings"
+    label: "Website-Einstellungen"
+    files:
+      - label: "Allgemein"
+        name: "general"
+        file: "data/settings.json"
+        fields:
+          - { label: "Seitenname", name: "siteName", widget: "string" }
+          - { label: "Slogan", name: "tagline", widget: "string" }
+          - { label: "Aktuelle Saison", name: "season", widget: "string" }
+          - { label: "Gründungsjahr", name: "foundedYear", widget: "string" }
+          - { label: "Kontakt E-Mail", name: "contactEmail", widget: "string" }
+          - { label: "Instagram URL", name: "instagramUrl", widget: "string" }
+          - { label: "Facebook URL", name: "facebookUrl", widget: "string" }
+          - { label: "YouTube URL", name: "youtubeUrl", widget: "string" }
